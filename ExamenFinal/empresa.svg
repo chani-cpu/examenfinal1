@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="330" viewBox="0 0 500 330">
+<rect width="500" height="330" rx="24" fill="#ead7c2"/>
+<ellipse cx="240" cy="255" rx="145" ry="20" fill="#c5a78a"/>
+<path d="M125 105h220l-22 125c-5 30-30 48-62 48h-52c-32 0-57-18-62-48z" fill="#fff8ef" stroke="#70452d" stroke-width="9"/>
+<path d="M345 135h34c52 0 52 78 0 78h-47" fill="none" stroke="#70452d" stroke-width="16"/>
+<path d="M175 80c-25-25 25-35 0-62M240 80c-25-25 25-35 0-62M305 80c-25-25 25-35 0-62" fill="none" stroke="#9b6847" stroke-width="8" stroke-linecap="round"/>
+<text x="250" y="190" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold" fill="#70452d">DANI COFFE</text>
+</svg>

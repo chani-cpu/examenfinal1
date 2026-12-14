@@ -1,0 +1,36 @@
+EXAMEN FINAL - HTML, CSS Y GIT
+
+Archivos:
+- index.html: estructura HTML solicitada.
+- styles.css: estilos CSS solicitados.
+- empresa.svg: imagen local utilizada en la página.
+
+PARA ABRIR:
+1. Extrae la carpeta ExamenFinal en el Escritorio.
+2. Abre Visual Studio Code.
+3. Selecciona Archivo > Abrir carpeta y elige ExamenFinal.
+4. Abre index.html y utiliza Live Server, o abre el archivo directamente en el navegador.
+
+COMANDOS GIT (terminal dentro de esta carpeta):
+git init
+git add .
+git commit -m "examen final"
+git log --oneline
+
+PARA SUBIR A GITHUB:
+1. Crea un repositorio vacío en GitHub con el nombre DANI-COFFE.
+2. Copia la URL real del repositorio y ejecuta:
+git remote add origin URL_DEL_REPOSITORIO
+git branch -M main
+git push -u origin main
+
+PUBLICAR EN VERCEL:
+1. Inicia sesión en Vercel con la misma cuenta de GitHub.
+2. Importa el repositorio DANI-COFFE.
+3. Pulsa Deploy.
+4. Copia la URL pública que Vercel genere.
+
+NOTA:
+Si Git informa que no está configurado tu nombre o correo, configura los datos de tu cuenta:
+git config --global user.name "Tu nombre"
+git config --global user.email "tu-correo@example.com"
